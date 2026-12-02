@@ -1,0 +1,19 @@
+# Replace the usernames with your real GitHub usernames.
+# With "Require review from Code Owners" on, GitHub asks the owner to approve changes to their area.
+/app/intake/        @person-a-username
+/static/intake.*    @person-a-username
+/tests/test_intake.py   @person-a-username
+
+/app/ledger/        @person-b-username
+/static/ledger.*    @person-b-username
+/tests/test_ledger.py   @person-b-username
+
+/app/messages/      @person-c-username
+/static/messages.*  @person-c-username
+/tests/test_messages.py @person-c-username
+
+# Shared files: everyone must approve
+/app/shared/        @person-a-username @person-b-username @person-c-username
+/static/shared.js   @person-a-username @person-b-username @person-c-username
+/static/style.css   @person-a-username @person-b-username @person-c-username
+/docs/CONTRACT.md   @person-a-username @person-b-username @person-c-username

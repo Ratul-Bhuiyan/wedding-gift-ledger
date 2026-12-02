@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ledger</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main>
+    <h1>Ledger</h1>
+    <p class="sub">What each family gave us, for when they host their own wedding. This page shows amounts; thank-you messages never do.</p>
+
+    <div class="tabs">
+      <button id="tabSearch" class="on">Search</button>
+      <button id="tabNeeds">Needs info <span id="needsCount"></span></button>
+    </div>
+
+    <div id="searchView">
+      <input id="q" placeholder="Search a name: Rahman, Shilpi, Tanvir..." style="width:100%" autofocus>
+      <div id="results"></div>
+    </div>
+    <div id="needsView" hidden>
+      <p class="muted">Gifts still missing a name or contents. Fill them in as people remember.</p>
+      <div id="needs"></div>
+    </div>
+  </main>
+  <script src="/static/shared.js"></script>
+  <script src="/static/ledger.js"></script>
+</body>
+</html>

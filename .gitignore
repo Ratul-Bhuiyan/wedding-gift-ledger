@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.db
+data/uploads/*
+!data/uploads/.gitkeep
+START_HERE.md

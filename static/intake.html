@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add notes</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main>
+    <h1>Add notes</h1>
+    <p class="sub">Photo or typed. Nothing is saved until you check it and press Save.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">A. Photo of the notes (optional)</h2>
+      <div class="row">
+        <input type="file" id="photo" accept="image/*">
+        <button id="readPhoto" disabled>Read photo</button>
+      </div>
+      <div id="previewWrap" hidden style="margin-top:10px">
+        <img id="preview" class="preview" alt="Photo of the notes">
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">B. Notes as text, one per line</h2>
+      <p class="muted">A photo fills this box. Fix any word that was read wrongly, or just type the notes here.</p>
+      <textarea id="text" placeholder="Rahman uncle - dinner set&#10;Shilpi khala + family, envelope"></textarea>
+      <div class="row" style="margin-top:8px">
+        <button class="primary" id="parse">Check notes</button>
+        <button id="sample">Load the 4 sample notes</button>
+      </div>
+    </div>
+
+    <div id="review" hidden>
+      <h2>C. Check each gift</h2>
+      <p class="muted">Leave the name blank if you don't know who gave it. It goes to the ledger's "Needs info" list.
+        Envelope amounts can be left blank and added later.</p>
+      <div class="card" style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Note</th><th>Giver</th><th>Family?</th><th>Type</th><th>What</th><th>Amount (৳)</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="row"><button class="primary" id="save">Save all</button></div>
+    </div>
+  </main>
+  <script src="/static/shared.js"></script>
+  <script src="/static/intake.js"></script>
+</body>
+</html>

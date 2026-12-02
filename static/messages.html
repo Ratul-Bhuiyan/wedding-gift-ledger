@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank-yous</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main>
+    <h1>Thank-yous</h1>
+    <p class="sub">Drafts name the real gift and never mention money. Read each one before you send it.</p>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="row between" style="margin:16px 0 4px">
+      <div class="row">
+        <select id="filter">
+          <option value="all">Everyone</option>
+          <option value="not_thanked">Not drafted yet</option>
+          <option value="drafted">Drafted</option>
+          <option value="sent">Sent</option>
+          <option value="waiting">Waiting for info</option>
+        </select>
+      </div>
+      <div class="row">
+        <button id="draftAllEn">Draft all ready (English)</button>
+        <button id="draftAllBn">Draft all ready (বাংলা)</button>
+      </div>
+    </div>
+
+    <div id="list"></div>
+    <div id="unidentified"></div>
+  </main>
+  <script src="/static/shared.js"></script>
+  <script src="/static/messages.js"></script>
+</body>
+</html>
